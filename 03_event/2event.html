@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> nikhil shahaji tamkhade</h1>
+    <button id="stop"> stop</button>
+</body>
+    <script>
+       const saynikhil=function(){
+        console.log("nikhil")
+       }
+       setTimeout(saynikhil,2000);
+
+       
+      const change= function(){
+        document.querySelector('h1').innerHTML="best  series in javascript"
+       }
+       const changeme=setTimeout(change,5000)
+         document.querySelector('#stop').
+         addEventListener('click',function(){
+            clearTimeout(changeme)
+         })
+    </script>
+
+</html>
